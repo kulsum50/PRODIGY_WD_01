@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+    color: #222; /* default dark text */
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff; /* white navbar */
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+nav.scrolled {
+    background: #1e1e2f; /* dark when scrolled */
+}
+
+.logo {
+    color: #1e1e2f; /* dark logo */
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav.scrolled .logo {
+    color: #ffffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1e1e2f; /* visible dark links */
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav.scrolled .nav-links a {
+    color: #ffffff;
+}
+
+.nav-links a:hover {
+    color: #ff6600; /* hover color */
+}
+
+/* Sections */
+.section {
+    height: 100vh;
+    padding-top: 120px;
+    text-align: center;
+}
+
+.home {
+    background: linear-gradient(135deg, #4b0082, #1e90ff);
+    color: #ffffff; /* white text on dark background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section:nth-child(even) {
+    background: #f4f4f4;
+    color: #222;
+}
+
+.section:nth-child(odd) {
+    background: #e0e0e0;
+    color: #222;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+}
